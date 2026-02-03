@@ -1,0 +1,136 @@
+export type Product = {
+  id: string
+  name: string
+  slug: string
+  category: string
+  price: number
+  rating: number
+  stock: number
+  badges?: ReadonlyArray<string>
+  description: string
+  image: string
+}
+
+// In a real app this would come from an API. Keeping it static simplifies the demo.
+export const products: Product[] = [
+  {
+    id: 'p-1001',
+    name: 'Aurora Noise-Cancelling Headphones',
+    slug: 'aurora-headphones',
+    category: 'Audio',
+    price: 199,
+    rating: 4.6,
+    stock: 42,
+    badges: ['bestseller', 'new'],
+    description: 'Wireless over-ear headphones with adaptive ANC and 35h battery life.',
+    image: 'https://dummyimage.com/400x400/0f172a/ffffff&text=Headphones',
+  },
+  {
+    id: 'p-1002',
+    name: 'Lumen 14" Ultrabook',
+    slug: 'lumen-14',
+    category: 'Computers',
+    price: 1299,
+    rating: 4.8,
+    stock: 18,
+    badges: ['featured'],
+    description: 'Featherweight laptop with OLED display and 16GB RAM.',
+    image: 'https://dummyimage.com/400x400/312e81/ffffff&text=Ultrabook',
+  },
+  {
+    id: 'p-1003',
+    name: 'Pulse Action Camera',
+    slug: 'pulse-action-cam',
+    category: 'Cameras',
+    price: 349,
+    rating: 4.4,
+    stock: 11,
+    badges: ['outdoor'],
+    description: '4K60 rugged action cam with horizon lock and waterproof housing.',
+    image: 'https://dummyimage.com/400x400/334155/ffffff&text=Action+Cam',
+  },
+  {
+    id: 'p-1004',
+    name: 'Cascade Smartwatch',
+    slug: 'cascade-watch',
+    category: 'Wearables',
+    price: 279,
+    rating: 4.2,
+    stock: 55,
+    badges: ['bestseller'],
+    description: 'GPS smartwatch with 10-day battery, sleep tracking, and NFC pay.',
+    image: 'https://dummyimage.com/400x400/0f766e/ffffff&text=Smartwatch',
+  },
+  {
+    id: 'p-1005',
+    name: 'Drift Mechanical Keyboard',
+    slug: 'drift-keyboard',
+    category: 'Peripherals',
+    price: 159,
+    rating: 4.7,
+    stock: 27,
+    badges: ['hot'],
+    description: 'Low-profile mechanical keyboard with hall-effect switches and per-key RGB.',
+    image: 'https://dummyimage.com/400x400/7c2d12/ffffff&text=Keyboard',
+  },
+  {
+    id: 'p-1006',
+    name: 'Nimbus 27" 4K Monitor',
+    slug: 'nimbus-27-monitor',
+    category: 'Displays',
+    price: 489,
+    rating: 4.5,
+    stock: 34,
+    badges: ['creator'],
+    description: '27-inch 4K IPS panel with 120Hz refresh and USB-C hub.',
+    image: 'https://dummyimage.com/400x400/1e293b/ffffff&text=4K+Monitor',
+  },
+  {
+    id: 'p-1007',
+    name: 'Summit Travel Backpack',
+    slug: 'summit-backpack',
+    category: 'Accessories',
+    price: 129,
+    rating: 4.3,
+    stock: 70,
+    badges: ['new'],
+    description: 'Carry-on compliant pack with laptop sleeve and modular packing cubes.',
+    image: 'https://dummyimage.com/400x400/064e3b/ffffff&text=Backpack',
+  },
+  {
+    id: 'p-1008',
+    name: 'Ember Portable Speaker',
+    slug: 'ember-speaker',
+    category: 'Audio',
+    price: 119,
+    rating: 4.1,
+    stock: 62,
+    badges: ['gift'],
+    description: 'Palm-sized Bluetooth speaker with IP67 rating and 16h playtime.',
+    image: 'https://dummyimage.com/400x400/9a3412/ffffff&text=Speaker',
+  },
+  {
+    id: 'p-1009',
+    name: 'Vertex Drone Mini',
+    slug: 'vertex-drone',
+    category: 'Drones',
+    price: 599,
+    rating: 4.6,
+    stock: 9,
+    badges: ['pro'],
+    description: 'Sub-250g drone with 48MP sensor, 34min flight time, and obstacle avoidance.',
+    image: 'https://dummyimage.com/400x400/1f2937/ffffff&text=Drone',
+  },
+  {
+    id: 'p-1010',
+    name: 'Helio Desk Lamp',
+    slug: 'helio-lamp',
+    category: 'Home',
+    price: 89,
+    rating: 4.0,
+    stock: 80,
+    badges: ['eco'],
+    description: 'LED desk lamp with ambient light sensor and wireless phone charging.',
+    image: 'https://dummyimage.com/400x400/4b5563/ffffff&text=Desk+Lamp',
+  },
+]
